@@ -29,22 +29,33 @@ A continuación se detalla el estado de implementación y la complejidad tempora
 
 ## 📂 Estructura del Repositorio
 
-El código está organizado por módulos independientes, cada uno con su implementación y pruebas unitarias básicas:
+El código está organizado por módulos temáticos, todos implementados en JavaScript:
 
     LEARN ALGORITHM AND STRUCTURE/
-    ├──Algoritmia/
-    │   ├── operadores.js
-    │   └── 
-    ├──conocer _ALgorismos/
-    │   ├── 
-    │   └── 
+    ├── Algoritmia/
+    │   └── operadores.js
+    ├── conocer _ALgorismos/
+    │   ├── 01_busqueda_lineal.js
+    │   └── 02_Busqueda_binaria.js
     ├── Estructuras y Tablas/
-    │   ├── 
-    │   └── 
-    ├──no lineal Hierarchical Structures/
-    |   |__
-    |   |__ 
+    │   ├── Conjuntos (Sets).js
+    │   ├── Montículos (Heaps).js
+    │   └── Tablas Hash (Hash Maps).js
+    ├── no lineal Hierarchical Structures/
+    │   ├── Arboles (Trees).js
+    │   └── Grafos (Graphs).js
+    ├── STRUCTURE OF DATA/
+    │   ├── 1-array_matrices.js
+    │   ├── 2-Linked Lists.js
+    │   ├── 3-pilas.js
+    │   └── 4-Colas.js
     └── README.md
+
+* **Algoritmia/**: ejercicios básicos de operadores.
+* **conocer _ALgorismos/**: algoritmos de búsqueda lineal y binaria.
+* **Estructuras y Tablas/**: conjuntos, montículos y tablas hash.
+* **STRUCTURE OF DATA/**: arreglos, listas enlazadas, pilas y colas.
+* **no lineal Hierarchical Structures/**: árboles y grafos.
 
 ---
 

@@ -66,9 +66,6 @@ function Sistem_Vf (data,conjunto) {
     }
     //tamanox
     console.log('tamano: ' , conjunto.size)
-
-    
-
 }
 // casos de prueba
 Sistem_Vf(9,conj)
